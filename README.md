@@ -65,7 +65,7 @@ The repo needs:
    - Running the app for validation: <how to start it and where to call it>.
    ```
 
-3. **Linear's GitHub integration with status automations.** In Linear, connect GitHub, then in the team's settings under **Workflows & automations** set "PR opened" to move the issue to **In Review** and "PR merged" to move it to **Done**. The team lead sets Backlog, Todo and In Progress itself, but never In Review or Done: it relies on these automations, and links each PR with the issue ID in its title and `Fixes <issue ID>` in its description.
+3. **Linear's GitHub integration with status automations.** In Linear, connect GitHub, then in the team's settings under **Workflows & automations** set "PR opened" to move the issue to **In Review** and "PR merged" to move it to **Done**. The team lead sets Backlog, Todo and In Progress itself, but never In Review or Done: it relies on these automations, and links each PR to its issue through the branch name (the issue's Linear `gitBranchName`) and `Fixes <issue ID>` in the PR description.
 
 The team writes its specs and plans to `docs/superpowers/`. They are part of how the work gets built, so keep them out of git (for example with `docs/superpowers/` in a global gitignore) unless a repo wants them shared.
 

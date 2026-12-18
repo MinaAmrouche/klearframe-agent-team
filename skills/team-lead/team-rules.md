@@ -29,7 +29,7 @@ The priorities document in Linear belongs to the user. It has three sections, **
 | In Review | Linear | a linked PR is opened |
 | Done | Linear | the linked PR is merged |
 
-Never set In Review or Done yourself: Linear's GitHub automations do it, as long as the PR title starts with the issue ID and its description has `Fixes <issue ID>`. If a ticket didn't move when its PR was opened or merged, tell the user: the link or the automation is broken.
+Never set In Review or Done yourself: Linear's GitHub automations do it, as long as the PR is linked to the issue by its branch name (the issue's Linear `gitBranchName`) and by `Fixes <issue ID>` in its description. If a ticket didn't move when its PR was opened or merged, tell the user: the link or the automation is broken.
 
 **Ask first:** anything that moves an item against the user's order, closing or cancelling a ticket, and any edit to the priorities document.
 
